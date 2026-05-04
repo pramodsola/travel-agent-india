@@ -1,0 +1,23 @@
+{
+  "cities": [
+    "Agra", "Ahmedabad", "Ajmer", "Allahabad", "Amritsar",
+    "Aurangabad", "Bangalore", "Bhopal", "Bhubaneswar", "Chandigarh",
+    "Chennai", "Coimbatore", "Dehradun", "Delhi", "Guwahati",
+    "Guntur", "Hubli", "Hyderabad", "Indore", "Jaipur",
+    "Jodhpur", "Kanpur", "Kochi", "Kolkata", "Lucknow",
+    "Madurai", "Mangalore", "Mumbai", "Mysore", "Nagpur",
+    "Nellore", "Patna", "Pondicherry", "Pune", "Raipur",
+    "Ranchi", "Salem", "Surat", "Tirupati", "Trichy",
+    "Udaipur", "Vadodara", "Varanasi", "Vellore", "Vijayawada",
+    "Visakhapatnam", "Warangal", "Shimla", "Manali", "Goa",
+    "Kota", "Nashik", "Rajkot", "Ludhiana", "Meerut",
+    "Agartala", "Imphal", "Shillong", "Aizawl", "Kohima",
+    "Itanagar", "Gangtok", "Durgapur", "Asansol", "Jamshedpur"
+  ],
+  "best_days": {
+    "avoid": ["Saturday", "Sunday", "Public Holidays", "Festival periods"],
+    "prefer": ["Tuesday", "Wednesday", "Thursday"],
+    "crowd_tip": "Weekdays have 30-40% less crowd at tourist and pilgrim spots",
+    "pricing_tip": "Bus and hotel prices spike 20-30% on weekends"
+  }
+}
